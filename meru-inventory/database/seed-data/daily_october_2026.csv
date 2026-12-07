@@ -1,0 +1,342 @@
+tanggal,bahan,satuan_hitung,pemakaian_hitung,hari_event
+2026-10-01,Beans,kg,0.25,0
+2026-10-01,Susu FM,liter,5,0
+2026-10-01,Gula Pasir,kg,0.3,0
+2026-10-01,Gula Aren,kg,0.2,0
+2026-10-01,Es Batu,kg,5,0
+2026-10-01,Minyak,liter,1,0
+2026-10-01,Telur,butir,16,0
+2026-10-01,Kentang,kg,0.39,0
+2026-10-01,Sosis Merah,pcs,6,0
+2026-10-01,Sosis Gede,pcs,4,0
+2026-10-01,Dimsum,pcs,18,0
+2026-10-02,Beans,kg,0.4,0
+2026-10-02,Susu FM,liter,8,0
+2026-10-02,Gula Pasir,kg,0.6,0
+2026-10-02,Gula Aren,kg,0.5,0
+2026-10-02,Es Batu,kg,15,0
+2026-10-02,Minyak,liter,1.7,0
+2026-10-02,Telur,butir,27.2,0
+2026-10-02,Kentang,kg,0.455,0
+2026-10-02,Sosis Merah,pcs,10,0
+2026-10-02,Sosis Gede,pcs,6,0
+2026-10-02,Dimsum,pcs,24,0
+2026-10-03,Beans,kg,0.45,0
+2026-10-03,Susu FM,liter,10,0
+2026-10-03,Gula Pasir,kg,1,0
+2026-10-03,Gula Aren,kg,0.7,0
+2026-10-03,Es Batu,kg,15,0
+2026-10-03,Minyak,liter,2.3,0
+2026-10-03,Telur,butir,32,0
+2026-10-03,Kentang,kg,0.65,0
+2026-10-03,Sosis Merah,pcs,15,0
+2026-10-03,Sosis Gede,pcs,10,0
+2026-10-03,Dimsum,pcs,30,0
+2026-10-04,Beans,kg,0.3,0
+2026-10-04,Susu FM,liter,10,0
+2026-10-04,Gula Pasir,kg,1,0
+2026-10-04,Gula Aren,kg,0.5,0
+2026-10-04,Es Batu,kg,15,0
+2026-10-04,Minyak,liter,1.8,0
+2026-10-04,Telur,butir,17.28,0
+2026-10-04,Kentang,kg,0.325,0
+2026-10-04,Sosis Merah,pcs,5,0
+2026-10-04,Sosis Gede,pcs,3,0
+2026-10-04,Dimsum,pcs,24,0
+2026-10-05,Beans,kg,0.3,0
+2026-10-05,Susu FM,liter,4,0
+2026-10-05,Gula Pasir,kg,0.05,0
+2026-10-05,Gula Aren,kg,0.05,0
+2026-10-05,Es Batu,kg,5,0
+2026-10-05,Minyak,liter,0.9,0
+2026-10-05,Telur,butir,15.36,0
+2026-10-05,Kentang,kg,0.325,0
+2026-10-05,Sosis Merah,pcs,4,0
+2026-10-05,Sosis Gede,pcs,5,0
+2026-10-05,Dimsum,pcs,24,0
+2026-10-06,Beans,kg,0.1,0
+2026-10-06,Susu FM,liter,3,0
+2026-10-06,Gula Pasir,kg,0.05,0
+2026-10-06,Gula Aren,kg,0.05,0
+2026-10-06,Es Batu,kg,5,0
+2026-10-06,Minyak,liter,1.3,0
+2026-10-06,Telur,butir,17.12,0
+2026-10-06,Kentang,kg,0.39,0
+2026-10-06,Sosis Merah,pcs,8,0
+2026-10-06,Sosis Gede,pcs,3,0
+2026-10-06,Dimsum,pcs,30,0
+2026-10-07,Beans,kg,0.1,0
+2026-10-07,Susu FM,liter,3,0
+2026-10-07,Gula Pasir,kg,0.05,0
+2026-10-07,Gula Aren,kg,0.05,0
+2026-10-07,Es Batu,kg,5,0
+2026-10-07,Minyak,liter,0.9,0
+2026-10-07,Telur,butir,6.72,0
+2026-10-07,Kentang,kg,0.196,0
+2026-10-07,Sosis Merah,pcs,6,0
+2026-10-07,Sosis Gede,pcs,5,0
+2026-10-07,Dimsum,pcs,36,0
+2026-10-08,Beans,kg,0.1,0
+2026-10-08,Susu FM,liter,3,0
+2026-10-08,Gula Pasir,kg,0.05,0
+2026-10-08,Gula Aren,kg,0.05,0
+2026-10-08,Es Batu,kg,10,0
+2026-10-08,Minyak,liter,1.1,0
+2026-10-08,Telur,butir,17.6,0
+2026-10-08,Kentang,kg,0.455,0
+2026-10-08,Sosis Merah,pcs,6,0
+2026-10-08,Sosis Gede,pcs,5,0
+2026-10-08,Dimsum,pcs,30,0
+2026-10-09,Beans,kg,0.3,0
+2026-10-09,Susu FM,liter,8,0
+2026-10-09,Gula Pasir,kg,0.1,0
+2026-10-09,Gula Aren,kg,0.1,0
+2026-10-09,Es Batu,kg,15,0
+2026-10-09,Minyak,liter,1.8,0
+2026-10-09,Telur,butir,14.4,0
+2026-10-09,Kentang,kg,0.325,0
+2026-10-09,Sosis Merah,pcs,7,0
+2026-10-09,Sosis Gede,pcs,4,0
+2026-10-09,Dimsum,pcs,24,0
+2026-10-10,Beans,kg,0.4,0
+2026-10-10,Susu FM,liter,8,0
+2026-10-10,Gula Pasir,kg,0.3,0
+2026-10-10,Gula Aren,kg,0.2,0
+2026-10-10,Es Batu,kg,15,0
+2026-10-10,Minyak,liter,2.3,0
+2026-10-10,Telur,butir,32,0
+2026-10-10,Kentang,kg,0.52,0
+2026-10-10,Sosis Merah,pcs,12,0
+2026-10-10,Sosis Gede,pcs,6,0
+2026-10-10,Dimsum,pcs,48,0
+2026-10-11,Beans,kg,0.4,0
+2026-10-11,Susu FM,liter,8,0
+2026-10-11,Gula Pasir,kg,0.3,0
+2026-10-11,Gula Aren,kg,0.5,0
+2026-10-11,Es Batu,kg,10,0
+2026-10-11,Minyak,liter,1.8,0
+2026-10-11,Telur,butir,11.2,0
+2026-10-11,Kentang,kg,0.036,0
+2026-10-11,Sosis Merah,pcs,9,0
+2026-10-11,Sosis Gede,pcs,5,0
+2026-10-11,Dimsum,pcs,12,0
+2026-10-12,Beans,kg,0.1,0
+2026-10-12,Susu FM,liter,3,0
+2026-10-12,Gula Pasir,kg,0.1,0
+2026-10-12,Gula Aren,kg,0.2,0
+2026-10-12,Es Batu,kg,5,0
+2026-10-12,Minyak,liter,0.9,0
+2026-10-12,Telur,butir,12.16,0
+2026-10-12,Kentang,kg,0.325,0
+2026-10-12,Sosis Merah,pcs,7,0
+2026-10-12,Sosis Gede,pcs,4,0
+2026-10-12,Dimsum,pcs,0,0
+2026-10-13,Beans,kg,0.15,0
+2026-10-13,Susu FM,liter,4,0
+2026-10-13,Gula Pasir,kg,0.1,0
+2026-10-13,Gula Aren,kg,0.1,0
+2026-10-13,Es Batu,kg,5,0
+2026-10-13,Minyak,liter,0.995,0
+2026-10-13,Telur,butir,14.576,0
+2026-10-13,Kentang,kg,0.52,0
+2026-10-13,Sosis Merah,pcs,8,0
+2026-10-13,Sosis Gede,pcs,2,0
+2026-10-13,Dimsum,pcs,12,0
+2026-10-14,Beans,kg,0.15,0
+2026-10-14,Susu FM,liter,4,0
+2026-10-14,Gula Pasir,kg,0.08,0
+2026-10-14,Gula Aren,kg,0.1,0
+2026-10-14,Es Batu,kg,5,0
+2026-10-14,Minyak,liter,1.237,0
+2026-10-14,Telur,butir,16,0
+2026-10-14,Kentang,kg,0.325,0
+2026-10-14,Sosis Merah,pcs,5,0
+2026-10-14,Sosis Gede,pcs,2,0
+2026-10-14,Dimsum,pcs,18,0
+2026-10-15,Beans,kg,0.15,0
+2026-10-15,Susu FM,liter,4,0
+2026-10-15,Gula Pasir,kg,0.07,0
+2026-10-15,Gula Aren,kg,0.1,0
+2026-10-15,Es Batu,kg,10,0
+2026-10-15,Minyak,liter,0.94,0
+2026-10-15,Telur,butir,16,0
+2026-10-15,Kentang,kg,0.52,0
+2026-10-15,Sosis Merah,pcs,7,0
+2026-10-15,Sosis Gede,pcs,0,0
+2026-10-15,Dimsum,pcs,12,0
+2026-10-16,Beans,kg,0.25,0
+2026-10-16,Susu FM,liter,7,0
+2026-10-16,Gula Pasir,kg,0.1,0
+2026-10-16,Gula Aren,kg,0.3,0
+2026-10-16,Es Batu,kg,10,0
+2026-10-16,Minyak,liter,2.128,0
+2026-10-16,Telur,butir,32,0
+2026-10-16,Kentang,kg,0.845,0
+2026-10-16,Sosis Merah,pcs,9,0
+2026-10-16,Sosis Gede,pcs,5,0
+2026-10-16,Dimsum,pcs,60,0
+2026-10-17,Beans,kg,0.3,0
+2026-10-17,Susu FM,liter,8,0
+2026-10-17,Gula Pasir,kg,0.2,0
+2026-10-17,Gula Aren,kg,0.3,0
+2026-10-17,Es Batu,kg,10,0
+2026-10-17,Minyak,liter,2,0
+2026-10-17,Telur,butir,32,0
+2026-10-17,Kentang,kg,0.715,0
+2026-10-17,Sosis Merah,pcs,7,0
+2026-10-17,Sosis Gede,pcs,3,0
+2026-10-17,Dimsum,pcs,48,0
+2026-10-18,Beans,kg,0.1,0
+2026-10-18,Susu FM,liter,3,0
+2026-10-18,Gula Pasir,kg,0.1,0
+2026-10-18,Gula Aren,kg,0.1,0
+2026-10-18,Es Batu,kg,5,0
+2026-10-18,Minyak,liter,2,0
+2026-10-18,Telur,butir,25.92,0
+2026-10-18,Kentang,kg,0.65,0
+2026-10-18,Sosis Merah,pcs,12,0
+2026-10-18,Sosis Gede,pcs,6,0
+2026-10-18,Dimsum,pcs,30,0
+2026-10-19,Beans,kg,0.1,0
+2026-10-19,Susu FM,liter,3,0
+2026-10-19,Gula Pasir,kg,0.1,0
+2026-10-19,Gula Aren,kg,0.15,0
+2026-10-19,Es Batu,kg,5,0
+2026-10-19,Minyak,liter,1,0
+2026-10-19,Telur,butir,16,0
+2026-10-19,Kentang,kg,0.52,0
+2026-10-19,Sosis Merah,pcs,6,0
+2026-10-19,Sosis Gede,pcs,4,0
+2026-10-19,Dimsum,pcs,18,0
+2026-10-20,Beans,kg,0.1,0
+2026-10-20,Susu FM,liter,3,0
+2026-10-20,Gula Pasir,kg,0.1,0
+2026-10-20,Gula Aren,kg,0.05,0
+2026-10-20,Es Batu,kg,5,0
+2026-10-20,Minyak,liter,1,0
+2026-10-20,Telur,butir,16,0
+2026-10-20,Kentang,kg,0.325,0
+2026-10-20,Sosis Merah,pcs,8,0
+2026-10-20,Sosis Gede,pcs,0,0
+2026-10-20,Dimsum,pcs,24,0
+2026-10-21,Beans,kg,0.1,0
+2026-10-21,Susu FM,liter,3,0
+2026-10-21,Gula Pasir,kg,0.1,0
+2026-10-21,Gula Aren,kg,0.1,0
+2026-10-21,Es Batu,kg,10,0
+2026-10-21,Minyak,liter,0.808,0
+2026-10-21,Telur,butir,16,0
+2026-10-21,Kentang,kg,0.39,0
+2026-10-21,Sosis Merah,pcs,9,0
+2026-10-21,Sosis Gede,pcs,5,0
+2026-10-21,Dimsum,pcs,18,0
+2026-10-22,Beans,kg,0.3,0
+2026-10-22,Susu FM,liter,4,0
+2026-10-22,Gula Pasir,kg,0.2,0
+2026-10-22,Gula Aren,kg,0.2,0
+2026-10-22,Es Batu,kg,10,0
+2026-10-22,Minyak,liter,1.192,0
+2026-10-22,Telur,butir,16,0
+2026-10-22,Kentang,kg,0.65,0
+2026-10-22,Sosis Merah,pcs,8,0
+2026-10-22,Sosis Gede,pcs,3,0
+2026-10-22,Dimsum,pcs,30,0
+2026-10-23,Beans,kg,0.2,0
+2026-10-23,Susu FM,liter,6,0
+2026-10-23,Gula Pasir,kg,0.2,0
+2026-10-23,Gula Aren,kg,0.2,0
+2026-10-23,Es Batu,kg,15,0
+2026-10-23,Minyak,liter,1.446,0
+2026-10-23,Telur,butir,32,0
+2026-10-23,Kentang,kg,0.52,0
+2026-10-23,Sosis Merah,pcs,10,0
+2026-10-23,Sosis Gede,pcs,4,0
+2026-10-23,Dimsum,pcs,24,0
+2026-10-24,Beans,kg,0.35,0
+2026-10-24,Susu FM,liter,8,0
+2026-10-24,Gula Pasir,kg,0.15,0
+2026-10-24,Gula Aren,kg,0.3,0
+2026-10-24,Es Batu,kg,15,0
+2026-10-24,Minyak,liter,2,0
+2026-10-24,Telur,butir,32,0
+2026-10-24,Kentang,kg,0.715,0
+2026-10-24,Sosis Merah,pcs,12,0
+2026-10-24,Sosis Gede,pcs,8,0
+2026-10-24,Dimsum,pcs,18,0
+2026-10-25,Beans,kg,0.15,1
+2026-10-25,Susu FM,liter,4,1
+2026-10-25,Gula Pasir,kg,0.1,1
+2026-10-25,Gula Aren,kg,0.15,1
+2026-10-25,Es Batu,kg,10,1
+2026-10-25,Minyak,liter,2.8,1
+2026-10-25,Telur,butir,48,1
+2026-10-25,Kentang,kg,0.715,1
+2026-10-25,Sosis Merah,pcs,16,1
+2026-10-25,Sosis Gede,pcs,16,1
+2026-10-25,Dimsum,pcs,42,1
+2026-10-26,Beans,kg,0.1,0
+2026-10-26,Susu FM,liter,3,0
+2026-10-26,Gula Pasir,kg,0.1,0
+2026-10-26,Gula Aren,kg,0.1,0
+2026-10-26,Es Batu,kg,5,0
+2026-10-26,Minyak,liter,1,0
+2026-10-26,Telur,butir,26.4,0
+2026-10-26,Kentang,kg,0,0
+2026-10-26,Sosis Merah,pcs,5,0
+2026-10-26,Sosis Gede,pcs,5,0
+2026-10-26,Dimsum,pcs,0,0
+2026-10-27,Beans,kg,0.1,0
+2026-10-27,Susu FM,liter,3,0
+2026-10-27,Gula Pasir,kg,0.15,0
+2026-10-27,Gula Aren,kg,0.15,0
+2026-10-27,Es Batu,kg,10,0
+2026-10-27,Minyak,liter,0.9,0
+2026-10-27,Telur,butir,16,0
+2026-10-27,Kentang,kg,0.39,0
+2026-10-27,Sosis Merah,pcs,7,0
+2026-10-27,Sosis Gede,pcs,4,0
+2026-10-27,Dimsum,pcs,42,0
+2026-10-28,Beans,kg,0.15,0
+2026-10-28,Susu FM,liter,4,0
+2026-10-28,Gula Pasir,kg,0.1,0
+2026-10-28,Gula Aren,kg,0.1,0
+2026-10-28,Es Batu,kg,5,0
+2026-10-28,Minyak,liter,1,0
+2026-10-28,Telur,butir,8.96,0
+2026-10-28,Kentang,kg,0.52,0
+2026-10-28,Sosis Merah,pcs,6,0
+2026-10-28,Sosis Gede,pcs,4,0
+2026-10-28,Dimsum,pcs,18,0
+2026-10-29,Beans,kg,0.15,0
+2026-10-29,Susu FM,liter,3,0
+2026-10-29,Gula Pasir,kg,0.1,0
+2026-10-29,Gula Aren,kg,0.1,0
+2026-10-29,Es Batu,kg,15,0
+2026-10-29,Minyak,liter,1,0
+2026-10-29,Telur,butir,16,0
+2026-10-29,Kentang,kg,0.455,0
+2026-10-29,Sosis Merah,pcs,8,0
+2026-10-29,Sosis Gede,pcs,6,0
+2026-10-29,Dimsum,pcs,12,0
+2026-10-30,Beans,kg,0.35,0
+2026-10-30,Susu FM,liter,7,0
+2026-10-30,Gula Pasir,kg,0.15,0
+2026-10-30,Gula Aren,kg,0.2,0
+2026-10-30,Es Batu,kg,15,0
+2026-10-30,Minyak,liter,2,0
+2026-10-30,Telur,butir,26.88,0
+2026-10-30,Kentang,kg,0.65,0
+2026-10-30,Sosis Merah,pcs,10,0
+2026-10-30,Sosis Gede,pcs,6,0
+2026-10-30,Dimsum,pcs,30,0
+2026-10-31,Beans,kg,0.3,0
+2026-10-31,Susu FM,liter,8,0
+2026-10-31,Gula Pasir,kg,0.1,0
+2026-10-31,Gula Aren,kg,0.2,0
+2026-10-31,Es Batu,kg,15,0
+2026-10-31,Minyak,liter,2,0
+2026-10-31,Telur,butir,37.12,0
+2026-10-31,Kentang,kg,0.78,0
+2026-10-31,Sosis Merah,pcs,15,0
+2026-10-31,Sosis Gede,pcs,8,0
+2026-10-31,Dimsum,pcs,42,0

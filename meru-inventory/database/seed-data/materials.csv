@@ -1,0 +1,55 @@
+no,kategori,kelompok,nama,is_kritis,mode_catat,satuan_beli,isi_per_satuan_beli,satuan_catat,pic_kategori,lead_time_hari,status_data
+1,Minuman,Sirup,Butterscotch,0,mingguan,botol,760 ml,botol,Barista,,"Turunan, cek Owner"
+2,Minuman,Sirup,Vanilla,0,mingguan,botol,760 ml,botol,Barista,,"Turunan, cek Owner"
+3,Minuman,Sirup,Stroberi,0,mingguan,botol,760 ml,botol,Barista,,"Turunan, cek Owner"
+4,Minuman,Sirup,Caramel,0,mingguan,botol,760 ml,botol,Barista,,"Turunan, cek Owner"
+5,Minuman,Sirup,Peppermint,0,mingguan,botol,650 ml,botol,Barista,,"Turunan, cek Owner"
+6,Minuman,Sirup,Peach,0,mingguan,botol,800 ml,botol,Barista,,"Turunan, cek Owner"
+7,Minuman,Sirup,Pistachio,0,mingguan,botol,760 ml,botol,Barista,,"Turunan, cek Owner"
+8,Minuman,Powder dan Topping,Matcha,0,mingguan,pack,800 g,pack,Barista,,"Turunan, cek Owner"
+9,Minuman,Powder dan Topping,Coklat,0,mingguan,pack,800 g,pack,Barista,,"Turunan, cek Owner"
+10,Minuman,Powder dan Topping,Red Velvet,0,mingguan,pack,800 g,pack,Barista,,"Turunan, cek Owner"
+11,Minuman,Powder dan Topping,Milo,0,mingguan,pack,990 g,pack,Barista,,"Turunan, cek Owner"
+12,Minuman,Powder dan Topping,Oreo,0,mingguan,pack,1 kg,pack,Barista,,"Turunan, cek Owner"
+13,Minuman,Powder dan Topping,Crumble Oreo,0,mingguan,pack,1 kg,pack,Barista,,"Turunan, cek Owner"
+14,Minuman,Powder dan Topping,Regal,0,mingguan,karton,48 pcs,karton,Barista,,"Turunan, cek Owner"
+15,Minuman,"Susu, Pemanis, dan Kopi",Beans,1,harian,pack,5 kg,kg,Barista,8,Terkonfirmasi
+16,Minuman,"Susu, Pemanis, dan Kopi",Beans Puntang,0,mingguan,pack,200 g,pack,Barista,,"Turunan, cek Owner"
+17,Minuman,"Susu, Pemanis, dan Kopi",Whipcream,0,mingguan,pack,200 g,pack,Barista,,"Turunan, cek Owner"
+18,Minuman,"Susu, Pemanis, dan Kopi",Susu FM,1,harian,karton,12 L,liter,Barista,2,Terkonfirmasi
+19,Minuman,"Susu, Pemanis, dan Kopi",Susu SKM,0,mingguan,kaleng,490 g,kaleng,Barista,,Terkonfirmasi
+20,Minuman,"Susu, Pemanis, dan Kopi",Gula Aren,1,harian,pack,200 g,kg,Barista,1,Terkonfirmasi
+21,Minuman,"Susu, Pemanis, dan Kopi",Gula Pasir,1,harian,pack,1 kg,kg,Barista,1,Terkonfirmasi
+22,Minuman,"Susu, Pemanis, dan Kopi",Krimer,0,mingguan,pack,500 g,pack,Barista,,"Turunan, dipakai (cek Owner)"
+23,Minuman,Minuman Kemasan dan Konsentrat,Fanta Putih,0,mingguan,,,,Barista,,Owner isi satuan beli
+24,Minuman,Minuman Kemasan dan Konsentrat,Jungle Jus Orange,0,mingguan,botol,1000 ml,botol,Barista,,"Turunan, cek Owner"
+25,Minuman,Minuman Kemasan dan Konsentrat,Jungle Jus Mangga,0,mingguan,botol,1000 ml,botol,Barista,,"Turunan, cek Owner"
+26,Minuman,Minuman Kemasan dan Konsentrat,Hydro,0,mingguan,pack,1 L,pack,Barista,,"Turunan, cek Owner"
+27,Minuman,Minuman Kemasan dan Konsentrat,Maxtea Lemon,0,mingguan,pack,750 g (30 sachet),pack,Barista,,"Turunan, cek Owner"
+28,Minuman,Minuman Kemasan dan Konsentrat,Lychee Buah,0,mingguan,kaleng,210 g,kaleng,Barista,,"Turunan, cek Owner"
+29,Minuman,Minuman Kemasan dan Konsentrat,Es Krim,0,mingguan,box,8 L,box,Barista,,"Turunan, cek Owner"
+30,Minuman,Minuman Kemasan dan Konsentrat,Es Batu,1,harian,bal,sekitar 10 kg,kg,Barista,1,PIC cek Owner
+31,Minuman,Minuman Kemasan dan Konsentrat,Big Cola,0,mingguan,botol,3 L,botol,Barista,,"Turunan, dipakai (cek Owner)"
+32,Makanan,Frozen Food,Kentang,1,harian,,,kg,Chef,2,Owner isi satuan beli
+33,Makanan,Frozen Food,Sosis Merah,1,harian,,,pcs,Chef,1,Owner isi satuan beli
+34,Makanan,Frozen Food,Sosis Gede,1,harian,,,pcs,Chef,1,Owner isi satuan beli
+35,Makanan,Frozen Food,Nugget,0,mingguan,,,,Chef,,Owner isi
+36,Makanan,Frozen Food,Fish Roll,0,mingguan,,,,Chef,,Owner isi
+37,Makanan,Frozen Food,Dimsum,1,harian,,,pcs,Chef,2,Owner isi satuan beli
+38,Makanan,Frozen Food,Cireng,0,mingguan,,,,Chef,,Owner isi
+39,Makanan,Frozen Food,Bakso,0,mingguan,,,,Chef,,Owner isi
+40,Makanan,Pendukung Operasional Dapur,Sajiku,0,mingguan,,,,Chef,,Owner isi
+41,Makanan,Pendukung Operasional Dapur,Maizena,0,mingguan,,,,Chef,,Owner isi
+42,Makanan,Pendukung Operasional Dapur,Meses,0,mingguan,,,,Chef,,Owner isi
+43,Makanan,Pendukung Operasional Dapur,Mentega,0,mingguan,,,,Chef,,Owner isi
+44,Makanan,Pendukung Operasional Dapur,Saus Sambal,0,mingguan,,,,Chef,,Owner isi
+45,Makanan,Pendukung Operasional Dapur,Kecap,0,mingguan,,,,Chef,,Owner isi
+46,Makanan,Pendukung Operasional Dapur,Keju,0,mingguan,,,,Chef,,Owner isi
+47,Makanan,Pendukung Operasional Dapur,Saus BP,0,mingguan,,,,Chef,,Owner isi
+48,Makanan,Pendukung Operasional Dapur,Saus BBQ,0,mingguan,,,,Chef,,Owner isi
+49,Makanan,Pendukung Operasional Dapur,Minyak,1,harian,,,liter,Chef,1,Owner isi satuan beli
+50,Makanan,Pendukung Operasional Dapur,Cabai,0,mingguan,,,,Chef,,Owner isi
+51,Makanan,Pendukung Operasional Dapur,Sayur,0,mingguan,,,,Chef,,Owner isi
+52,Makanan,Pendukung Operasional Dapur,Beras,0,mingguan,,,,Chef,,Owner isi
+53,Makanan,Pendukung Operasional Dapur,Telur,1,harian,kg,1 kg = ±16 butir,butir,Chef,1,Owner isi satuan beli (catat butir)
+54,Minuman,Minuman Kemasan dan Konsentrat,Air Mineral,0,mingguan,,,,Barista,,Owner isi satuan beli
